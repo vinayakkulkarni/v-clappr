@@ -18,15 +18,15 @@
     "@fontsource-variable/geist-mono": "^5.3.1",
     "hls.js": "^1.7.5",
     "v-clappr": "workspace:*",
-    "vue": "^3.5.47"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "tailwindcss": "^4.3.5",
     "typescript": "6.0.3",
-    "vite": "^8.4.2",
-    "vue-tsc": "^3.4.1",
-    "wrangler": "^4.173.1"
+    "vite": "^8.4.5",
+    "vue-tsc": "^3.4.4",
+    "wrangler": "^4.177.0"
   }
 }
