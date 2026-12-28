@@ -14,7 +14,7 @@
     "@clappr/core": "0.18.2",
     "@clappr/hlsjs-playback": "3.1.6",
     "@clappr/plugins": "0.9.19",
-    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist": "^6.0.0",
     "@fontsource-variable/geist-mono": "^5.3.1",
     "hls.js": "^1.7.5",
     "v-clappr": "workspace:*",
