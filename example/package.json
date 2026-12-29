@@ -25,8 +25,8 @@
     "@vitejs/plugin-vue": "^6.1.2",
     "tailwindcss": "^4.3.5",
     "typescript": "6.0.3",
-    "vite": "^8.4.5",
-    "vue-tsc": "^3.4.4",
+    "vite": "^8.4.6",
+    "vue-tsc": "^3.4.5",
     "wrangler": "^4.177.0"
   }
 }
